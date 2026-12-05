@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El Tintero — Café de Especialidad & Librería (Demo E-commerce)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/cafe.css">
+</head>
+<body>
+
+  <!-- Barra superior de contexto (Demo de ARBO Digital Studio) -->
+  <div class="demo-bar">
+    <span><strong>Demo Conceptual · E-commerce</strong> — Ejemplo interactivo creado por ARBO Digital Studio</span>
+    <a href="../../proyectos.html">← Volver a Proyectos</a>
+  </div>
+
+  <!-- Navegación de la cafetería -->
+  <header class="cafe-header">
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <span class="brand-icon">☕</span>
+        <div>
+          <strong>EL TINTERO</strong>
+          <small>Café &amp; Letras</small>
+        </div>
+      </a>
+
+      <nav class="cafe-nav">
+        <a href="#menu">Tienda &amp; Carta</a>
+        <a href="#experiencia">La Experiencia</a>
+        <a href="#suscripcion">Club de Lectura</a>
+      </nav>
+
+      <button id="openCartBtn" class="cart-btn" aria-label="Abrir carrito">
+        <span>Carrito</span>
+        <span id="cartCount" class="cart-badge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero temático -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="pill">Tostaduría Artesanal &amp; Librería</span>
+        <h1>Donde cada taza cuenta una historia.</h1>
+        <p>Granos de altura recién tostados, infusiones botánicas y cajas literarias enviadas directo a tu mesa. Explora nuestra tienda en línea.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn-primary">Explorar catálogo</a>
+          <a href="#experiencia" class="btn-secondary">Conocer el concepto</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="story-card">
+          <div class="story-tag">Edición de Temporada</div>
+          <h3>Blend "Capítulo Uno"</h3>
+          <p>Notas a cacao oscuro, avellana tostada y panela orgánica. Cosecha de altura 1,750 msnm.</p>
+          <div class="story-meta">
+            <span>Tueste Medio</span>
+            <span>•</span>
+            <span>340g / Grano o Molido</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catálogo interactivo -->
+  <section id="menu" class="catalog-section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Catálogo Online</span>
+          <h2>Nuestros favoritos de la casa</h2>
+        </div>
+
+        <div class="filters" role="tablist" aria-label="Filtrar productos">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="grano">Café en Grano</button>
+          <button class="filter-btn" data-filter="bebidas">Bebidas de Autor</button>
+          <button class="filter-btn" data-filter="boxes">Boxes Temáticos</button>
+        </div>
+      </div>
+
+      <div id="productGrid" class="product-grid">
+        <!-- Los productos se renderizan desde cafe.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de atmósfera / temática -->
+  <section id="experiencia" class="experience-section">
+    <div class="container exp-grid">
+      <div class="exp-box">
+        <span class="exp-num">01</span>
+        <h3>Tueste semanal en lotes pequeños</h3>
+        <p>Tostamos cada martes para garantizar que el aroma y los aceites esenciales lleguen intactos.</p>
+      </div>
+      <div class="exp-box">
+        <span class="exp-num">02</span>
+        <h3>Maridaje literario</h3>
+        <p>Cada bolsa incluye una tarjeta con una recomendación de lectura y playlist para acompañar tu pausa.</p>
+      </div>
+      <div class="exp-box">
+        <span class="exp-num">03</span>
+        <h3>Entrega rápida a domicilio</h3>
+        <p>Pedidos listos para retiro en barra o envío el mismo día en el área metropolitana.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banner de suscripción -->
+  <section id="suscripcion" class="club-section">
+    <div class="container club-card">
+      <div>
+        <span class="eyebrow">Suscripción Mensual</span>
+        <h2>Únete al Club Café &amp; Letras</h2>
+        <p>Recibe cada mes una bolsa de café de edición limitada junto con un libro seleccionado sorpresa.</p>
+      </div>
+      <button class="btn-primary" onclick="addClubBox()">Agregar Box Mensual (Q185)</button>
+    </div>
+  </section>
+
+  <!-- Footer propio de la cafetería -->
+  <footer class="cafe-footer">
+    <div class="container footer-flex">
+      <div>
+        <strong>EL TINTERO — Café &amp; Letras</strong>
+        <p>Sitio de demostración conceptual desarrollado por ARBO Digital Studio.</p>
+      </div>
+      <a href="../../contacto.html" class="btn-secondary">¿Quieres una tienda así? Cotizar →</a>
+    </div>
+  </footer>
+
+  <!-- Drawer del Carrito de Compras -->
+  <div id="cartOverlay" class="cart-overlay"></div>
+  <aside id="cartDrawer" class="cart-drawer" aria-label="Carrito de compras">
+    <div class="cart-header">
+      <h3>Tu Pedido</h3>
+      <button id="closeCartBtn" class="close-btn" aria-label="Cerrar carrito">✕</button>
+    </div>
+
+    <div id="cartItems" class="cart-items">
+      <p class="empty-msg">Tu carrito está vacío. Agrega un café o box para probar la experiencia.</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">Q0.00</strong>
+      </div>
+      <button id="checkoutBtn" class="btn-primary full-width">Simular Finalizar Compra</button>
+      <p id="checkoutFeedback" class="checkout-feedback" role="status"></p>
+    </div>
+  </aside>
+
+  <script src="js/cafe.js"></script>
+</body>
+</html>

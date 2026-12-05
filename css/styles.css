@@ -115,3 +115,121 @@ footer .tl{margin:0 0 6px;font-family:var(--fh);font-style:italic;color:#b8d6eb}
 .social{display:flex;gap:12px;justify-content:center;margin:16px 0}
 .social a{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.22);display:grid;place-items:center;color:#b8d6eb;transition:background .2s,color .2s}
 .social a:hover{background:#b8d6eb;color:#0f2237}
+
+/*estilos extra e-commerce*/
+.cafe-thumb {
+  height: 150px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #261811, #b85d3b);
+  color: #faf6f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 14px;
+  text-align: center;
+}
+
+.cafe-thumb-icons {
+  font-size: 1.5rem;
+  line-height: 1.1;
+}
+
+.cafe-thumb strong {
+  font-family: var(--fh);
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+}
+
+.cafe-thumb small {
+  font-size: 0.76rem;
+  opacity: 0.9;
+}
+
+.cafe-thumb-cta {
+  text-align: center;
+  margin-top: 10px;
+}
+/*estilos extra corporativo*/
+.corp-thumb {
+  height: 150px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #0b111a, #233044);
+  border: 1px solid rgba(198, 164, 103, 0.35);
+  color: #f3f5f8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 14px;
+  text-align: center;
+}
+
+.corp-thumb-badge {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #c6a467;
+  color: #c6a467;
+  display: grid;
+  place-items: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.corp-thumb strong {
+  font-family: var(--fh);
+  font-size: 0.9rem;
+  letter-spacing: 0.08em;
+}
+
+.corp-thumb small {
+  font-size: 0.75rem;
+  color: #c6a467;
+}
+
+.corp-thumb-cta {
+  text-align: center;
+  margin-top: 10px;
+}
+/*estilos extra landing*/
+.landing-thumb {
+  height: 150px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #155580, #0e9f6e);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 14px;
+  text-align: center;
+}
+
+.landing-thumb-pill {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.landing-thumb strong {
+  font-family: var(--fh);
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+}
+
+.landing-thumb small {
+  font-size: 0.76rem;
+  opacity: 0.92;
+}
+
+.landing-thumb-cta {
+  text-align: center;
+  margin-top: 10px;
+}

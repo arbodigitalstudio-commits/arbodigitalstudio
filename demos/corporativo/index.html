@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VALMONT MOTORS — Vehículos de Lujo (Demo Corporativa)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/corp.css">
+</head>
+<body>
+
+  <!-- Barra de contexto ARBO Digital Studio -->
+  <div class="demo-bar">
+    <span><strong>Demo Conceptual · Sitio Corporativo</strong> — Ejemplo de agencia / firma por ARBO Digital Studio</span>
+    <a href="../../proyectos.html">← Volver a Proyectos</a>
+  </div>
+
+  <!-- Encabezado corporativo -->
+  <header class="corp-header">
+    <div class="container nav-row">
+      <a href="#" class="brand">
+        <span class="brand-mark">VM</span>
+        <div>
+          <strong>VALMONT MOTORS</strong>
+          <small>AUTOMOTIVE ATELIER</small>
+        </div>
+      </a>
+
+      <nav class="corp-nav">
+        <a href="#inventario">Inventario</a>
+        <a href="#respaldo">Respaldo &amp; Garantía</a>
+        <a href="#cita">Cita Privada</a>
+      </nav>
+
+      <a href="#cita" class="btn-gold">Solicitar Asesoría</a>
+    </div>
+  </header>
+
+  <!-- Hero formal -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Representación &amp; Selección Exclusiva</span>
+        <h1>Ingeniería, precisión y presencia en cada trayecto.</h1>
+        <p>Seleccionamos y comercializamos vehículos de alta gama con historial verificado, inspección técnica de 150 puntos y asesoría patrimonial a la medida.</p>
+        <div class="hero-actions">
+          <a href="#inventario" class="btn-gold">Ver inventario disponible</a>
+          <a href="#respaldo" class="btn-outline">Nuestro estándar</a>
+        </div>
+      </div>
+
+      <aside class="metrics-panel" aria-label="Indicadores institucionales">
+        <div class="metric">
+          <strong>18+</strong>
+          <span>Años de trayectoria en el segmento premium</span>
+        </div>
+        <div class="metric">
+          <strong>150 pts</strong>
+          <span>Certificación mecánica y documental previa</span>
+        </div>
+        <div class="metric">
+          <strong>100%</strong>
+          <span>Atención privada con cita programada</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Inventario filtrable -->
+  <section id="inventario" class="inventory-section">
+    <div class="container">
+      <div class="section-top">
+        <div>
+          <span class="eyebrow">Colección Actual</span>
+          <h2>Unidades seleccionadas</h2>
+        </div>
+
+        <div class="filter-group" role="tablist" aria-label="Filtrar categoría de vehículo">
+          <button class="filter-btn active" data-cat="all">Todos</button>
+          <button class="filter-btn" data-cat="sedan">Sedán Ejecutivo</button>
+          <button class="filter-btn" data-cat="suv">SUV de Lujo</button>
+          <button class="filter-btn" data-cat="deportivo">Coupé &amp; Deportivo</button>
+        </div>
+      </div>
+
+      <div id="vehicleGrid" class="vehicle-grid"></div>
+    </div>
+  </section>
+
+  <!-- Pilares corporativos -->
+  <section id="respaldo" class="pillars-section">
+    <div class="container">
+      <span class="eyebrow">Estándar Corporativo</span>
+      <h2>Confianza respaldada por procesos</h2>
+
+      <div class="pillars-grid">
+        <article class="pillar">
+          <h3>Historial y Procedencia</h3>
+          <p>Cada unidad cuenta con trazabilidad documental completa, mantenimiento en agencia y validación legal antes de su exhibición.</p>
+        </article>
+        <article class="pillar">
+          <h3>Financiamiento y Leasing</h3>
+          <p>Esquemas estructurados de crédito automotriz, arrendamiento financiero y toma de vehículo a cuenta con evaluación discreta.</p>
+        </article>
+        <article class="pillar">
+          <h3>Posventa Dedicada</h3>
+          <p>Acompañamiento técnico continuo, gestión de seguros especializados y entrega a domicilio en todo el país.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario formal de cita -->
+  <section id="cita" class="appointment-section">
+    <div class="container appt-box">
+      <div class="appt-info">
+        <span class="eyebrow">Atención Ejecutiva</span>
+        <h2>Agende una consulta privada</h2>
+        <p>Indique el modelo de su interés o el perfil de vehículo que busca. Un asesor especializado coordinará una presentación en sala o prueba de manejo.</p>
+      </div>
+
+      <form id="apptForm" class="appt-form">
+        <div class="form-row">
+          <label for="clientName">Nombre completo</label>
+          <input id="clientName" name="clientName" type="text" required placeholder="Ej. Alejandro Castellanos">
+        </div>
+
+        <div class="form-row">
+          <label for="clientContact">Correo o teléfono directo</label>
+          <input id="clientContact" name="clientContact" type="text" required placeholder="correo@empresa.com o +502 0000-0000">
+        </div>
+
+        <div class="form-row">
+          <label for="vehicleSelect">Unidad de interés</label>
+          <select id="vehicleSelect" name="vehicleSelect">
+            <option value="Consulta general de inventario">Consulta general de inventario</option>
+            <option value="Mercedes-AMG GT 53 (2025)">Mercedes-AMG GT 53 (2025)</option>
+            <option value="Porsche Cayenne Coupé (2024)">Porsche Cayenne Coupé (2024)</option>
+            <option value="BMW 740i xDrive Executive (2025)">BMW 740i xDrive Executive (2025)</option>
+            <option value="Range Rover Autobiography (2024)">Range Rover Autobiography (2024)</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-gold full-btn">Solicitar cita ejecutiva</button>
+        <p id="apptStatus" class="appt-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer corporativo -->
+  <footer class="corp-footer">
+    <div class="container footer-row">
+      <div>
+        <strong>VALMONT MOTORS</strong>
+        <p>Demostración conceptual de sitio corporativo desarrollada por ARBO Digital Studio.</p>
+      </div>
+      <a href="../../contacto.html" class="btn-outline">Cotizar un sitio corporativo →</a>
+    </div>
+  </footer>
+
+  <script src="js/corp.js"></script>
+</body>
+</html>
