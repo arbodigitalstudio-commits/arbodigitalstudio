@@ -45,6 +45,3 @@ document.addEventListener('DOMContentLoaded', function () {
 
   document.body.appendChild(waLink);
 });
-```[cite: 9]
-
-Recuerda tener también las reglas de `.wa-float` en `css/styles.css` para que se posicione abajo a la derecha[cite: 9]. Si en alguna página no cargas `js/main.js`, ahí mismo puedes pegar el enlace `<a class="wa-float" ...>` directamente.
