@@ -14,8 +14,9 @@
 <div class="wrap">
   <nav>
     <a class="logo" href="index.html" aria-label="ARBO Digital Studio"><img src="assets/mark.png" alt=""><i class="dv"></i><span class="wm"><b>ARBO</b><small>DIGITAL STUDIO</small></span></a>
-    <div class="links" id="links"><a href="index.html">Inicio</a><a href="servicios.html">Servicios</a><a href="proyectos.html">Proyectos</a><a href="nosotros.html">Nosotros</a><a href="contacto.html" aria-current="page">Contacto</a></div>
+    <div class="links" id="links"><a href="index.html">Inicio</a><a href="servicios.html">Servicios</a><a href="proyectos.html">Proyectos</a><a href="nosotros.html">Nosotros</a><a href="contacto.html" data-i18n="nav_contact" aria-current="page">Contacto</a></div>
     <div class="nav-right"><a class="btn pill" href="contacto.html">Contáctanos</a><button class="menu" aria-label="Abrir menú" aria-expanded="false">☰</button></div>
+    <button type="button" id="langToggle" class="btn pill" aria-label="Switch language to English">EN</button>
   </nav>
 <div class="page-head"><h1>Hagamos realidad tu próximo proyecto.</h1><p class="lead">¿Tienes una idea, necesitas mejorar tu sitio web o buscas una solución digital para tu empresa? Nos gustaría conocer tu proyecto. Cuéntanos qué necesitas y nuestro equipo se pondrá en contacto contigo para explorar cómo podemos ayudarte.</p></div>
 </div>
@@ -29,7 +30,7 @@
         <h2>Cuéntanos sobre tu negocio</h2>
         <p class="sub">Completa los detalles principales para preparar una propuesta más acertada.</p>
 
-        <form id="contactForm" action="TU_ENDPOINT_DE_FORMSPREEE_O_WEB3FORMS" method="POST">
+        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
           <div class="field">
             <label for="nombre">Nombre completo</label>
             <input id="nombre" name="nombre" type="text" placeholder="Ej. Sofía Morales" required>

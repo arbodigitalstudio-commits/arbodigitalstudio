@@ -1,6 +1,15 @@
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
 // ARBO Digital Studio - comportamiento del sitio
 // Dato de contacto: cámbialo aquí si algún día se actualiza.
 var EMAIL = 'arbodigitalstudio@gmail.com';
+var WEB3FORMS_KEY = 'a7426a2e-53fe-4b70-834f-b50d67e39a51';
 
 // Menú en celular
 var menuBtn = document.querySelector('.menu');
@@ -11,18 +20,79 @@ if (menuBtn) {
   });
 }
 
-// Formulario de contacto: abre la app de correo con el mensaje escrito.
-// Más adelante se puede cambiar por Formspree o Web3Forms.
-var form = document.getElementById('f');
-if (form) {
-  form.addEventListener('submit', function (e) {
+// Formulario de contacto con Web3Forms
+var contactForm = document.getElementById('contactForm');
+var formStatus = document.getElementById('formStatus');
+if (contactForm) {
+  contactForm.addEventListener('submit', function (e) {
     e.preventDefault();
-    var d = new FormData(form);
-    var nombre = d.get('nombre');
-    var cuerpo = 'Nombre: ' + nombre + '\nCorreo: ' + d.get('correo') + '\n\n' + d.get('mensaje');
-    location.href = 'mailto:' + EMAIL +
-      '?subject=' + encodeURIComponent('Consulta desde la web – ' + nombre) +
-      '&body=' + encodeURIComponent(cuerpo);
+
+    var submitBtn = contactForm.querySelector('button[type="submit"]');
+    var formData = new FormData(contactForm);
+
+    formData.append('access_key', WEB3FORMS_KEY);
+    formData.append('subject', 'Nueva consulta desde ARBO Digital Studio');
+    formData.append('from_name', 'ARBO Digital Studio');
+
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Enviando...';
+    }
+    if (formStatus) {
+      formStatus.textContent = '';
+    }
+
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      body: formData
+    })
+      .then(function (response) {
+        return response.json();
+      })
+      .then(function (data) {
+        if (data.success) {
+          var nombreCliente = formData.get('nombre') || 'tu mensaje';
+          var servicioElegido = formData.get('servicio');
+
+          if (formStatus) {
+            formStatus.innerHTML =
+              '<div class="confirm-card">' +
+                '<div class="confirm-badge" aria-hidden="true">✓</div>' +
+                '<div>' +
+                  '<strong>¡Consulta recibida, ' + escapeHtml(nombreCliente) + '!</strong>' +
+                  '<p>Recibimos tu información' +
+                    (servicioElegido ? ' sobre <b>' + escapeHtml(servicioElegido) + '</b>' : '') +
+                    '. Revisaremos los detalles y te responderemos a la brevedad.</p>' +
+                  '<button type="button" class="confirm-reset" id="newInquiryBtn">Enviar otra consulta</button>' +
+                '</div>' +
+              '</div>';
+
+            var newBtn = document.getElementById('newInquiryBtn');
+            if (newBtn) {
+              newBtn.addEventListener('click', function () {
+                formStatus.innerHTML = '';
+              });
+            }
+          }
+          contactForm.reset();
+        
+        } else {
+          if (formStatus) {
+            formStatus.textContent = data.message || 'No se pudo enviar el mensaje. Intenta de nuevo en unos minutos.';
+          }
+        }
+      })
+      .catch(function () {
+        if (formStatus) {
+          formStatus.textContent = 'Hubo un problema de conexión al enviar. Intenta de nuevo o escríbenos por WhatsApp.';
+        }
+      })
+      .finally(function () {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Enviar consulta';
+        }
+      });
   });
 }
 
@@ -44,4 +114,66 @@ document.addEventListener('DOMContentLoaded', function () {
     '</svg>';
 
   document.body.appendChild(waLink);
+});
+
+/* Traducción a inglés */
+var TRANSLATIONS = {
+  es: {
+    lang_btn: 'EN',
+    nav_home: 'Inicio',
+    nav_services: 'Servicios',
+    nav_projects: 'Proyectos',
+    nav_about: 'Nosotros',
+    nav_contact: 'Contacto',
+    hero_title: 'Soluciones digitales pensadas para crecer',
+    hero_lead: 'Diseñamos y desarrollamos sitios web claros, rápidos y enfocados en resultados reales.'
+  },
+  en: {
+    lang_btn: 'ES',
+    nav_home: 'Home',
+    nav_services: 'Services',
+    nav_projects: 'Projects',
+    nav_about: 'About',
+    nav_contact: 'Contact',
+    hero_title: 'Digital solutions built for growth',
+    hero_lead: 'We design and build clear, fast websites focused on real business results.'
+  }
+};
+
+function applyLanguage(lang) {
+  var dict = TRANSLATIONS[lang] || TRANSLATIONS.es;
+  document.documentElement.lang = lang;
+  localStorage.setItem('arbo_lang', lang);
+
+  document.querySelectorAll('[data-i18n]').forEach(function (el) {
+    var key = el.getAttribute('data-i18n');
+    if (dict[key]) {
+      el.textContent = dict[key];
+    }
+  });
+
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(function (el) {
+    var key = el.getAttribute('data-i18n-placeholder');
+    if (dict[key]) {
+      el.setAttribute('placeholder', dict[key]);
+    }
+  });
+
+  var toggleBtn = document.getElementById('langToggle');
+  if (toggleBtn) {
+    toggleBtn.textContent = dict.lang_btn;
+  }
+}
+
+document.addEventListener('DOMContentLoaded', function () {
+  var savedLang = localStorage.getItem('arbo_lang') || 'es';
+  applyLanguage(savedLang);
+
+  var toggleBtn = document.getElementById('langToggle');
+  if (toggleBtn) {
+    toggleBtn.addEventListener('click', function () {
+      var current = localStorage.getItem('arbo_lang') || 'es';
+      applyLanguage(current === 'es' ? 'en' : 'es');
+    });
+  }
 });

@@ -340,3 +340,51 @@ footer .tl{margin:0 0 6px;font-family:var(--fh);font-style:italic;color:#b8d6eb}
     height: 52px;
   }
 }
+/*estilos contact confirm*/
+.confirm-card {
+  margin-top: 16px;
+  padding: 18px 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(56, 189, 125, 0.45);
+  background: rgba(16, 185, 129, 0.1);
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.confirm-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: #10b981;
+  color: #06131c;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  font-size: 1rem;
+}
+
+.confirm-card strong {
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.confirm-card p {
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  opacity: 0.92;
+}
+
+.confirm-reset {
+  background: transparent;
+  border: 1px solid currentColor;
+  color: inherit;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
