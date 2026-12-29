@@ -388,3 +388,236 @@ footer .tl{margin:0 0 6px;font-family:var(--fh);font-style:italic;color:#b8d6eb}
   font-weight: 600;
   cursor: pointer;
 }
+
+/*media query movil*/
+@media (max-width: 768px) {
+  header.hero,
+  header.hero .wrap {
+    overflow-x: clip;
+  }
+
+  header.hero nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    min-width: 0;
+    flex-wrap: nowrap;
+  }
+
+  header.hero .logo {
+    min-width: 0;
+    flex: 1 1 auto;
+  }
+
+  header.hero .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+
+  header.hero .nav-right .btn.pill {
+    padding: 8px 12px;
+    font-size: 0.82rem;
+    white-space: nowrap;
+  }
+
+  header.hero .menu {
+    flex-shrink: 0;
+  }
+
+  /* Evita que #langToggle quede cortado a la derecha si está fuera de .nav-right */
+  header.hero #langToggle {
+    display: none;
+  }
+
+  /* Quita el subrayado blanco residual en enlaces activos del menú móvil */
+  .mobile-menu-links a[aria-current="page"] {
+    border-bottom: 0;
+    text-decoration: none;
+    border-left: 3px solid var(--brand-2, #6aa7d6);
+    padding-left: 12px;
+  }
+}
+/**/
+.services-intro {
+  margin-bottom: 28px;
+}
+
+.service-rows {
+  display: grid;
+  border-top: 1px solid var(--line, rgba(255, 255, 255, 0.12));
+}
+
+.service-row {
+  display: grid;
+  grid-template-columns: 112px 1fr auto;
+  gap: 20px;
+  align-items: center;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line, rgba(255, 255, 255, 0.12));
+}
+
+.service-thumb {
+  width: 112px;
+  height: 76px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #112133;
+}
+
+.service-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.service-top h3 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.service-body p {
+  margin: 0;
+  color: var(--muted, #9fb2c5);
+}
+
+.pill-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.pill-tag.is-primary {
+  background: rgba(16, 185, 129, 0.16);
+  color: #6ee7b7;
+  border-color: rgba(16, 185, 129, 0.35);
+}
+
+.pill-tag.is-roadmap {
+  background: rgba(217, 119, 6, 0.18);
+  color: #fcd34d;
+  border-color: rgba(217, 119, 6, 0.35);
+}
+
+.pill-tag.is-addon {
+  background: rgba(59, 130, 246, 0.16);
+  color: #93c5fd;
+  border-color: rgba(59, 130, 246, 0.35);
+}
+
+@media (max-width: 768px) {
+  .service-row {
+    grid-template-columns: 84px 1fr;
+    gap: 14px;
+  }
+
+  .service-thumb {
+    width: 84px;
+    height: 64px;
+  }
+
+  .service-cta {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+}
+.service-lines {
+  margin-top: 48px;
+}
+
+.service-badge-art {
+  width: 96px;
+  height: 68px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-family: var(--fh, Sora, sans-serif);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  color: #cfe4f7;
+  background: linear-gradient(135deg, rgba(50, 101, 141, 0.35), rgba(17, 33, 51, 0.95));
+  border: 1px solid rgba(184, 214, 235, 0.22);
+}
+
+.pill-tag.is-upcoming {
+  background: rgba(217, 119, 6, 0.18);
+  color: #fcd34d;
+  border-color: rgba(217, 119, 6, 0.35);
+}
+
+.pill-tag.is-phase {
+  background: rgba(139, 92, 246, 0.18);
+  color: #c4b5fd;
+  border-color: rgba(139, 92, 246, 0.35);
+}
+
+@media (max-width: 768px) {
+  .service-badge-art {
+    width: 76px;
+    height: 58px;
+    font-size: 0.76rem;
+  }
+}
+/* Proyecto destacado en proyectos.html */
+.featured-project {
+  margin-bottom: 48px;
+}
+
+.featured-card {
+  margin-top: 18px;
+  padding: 28px;
+  border-color: rgba(184, 214, 235, 0.22);
+}
+
+.featured-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.featured-meta strong {
+  color: var(--text);
+  font-family: var(--fh);
+  letter-spacing: 0.04em;
+}
+
+.featured-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 8px;
+}
+
+.featured-card p {
+  max-width: 720px;
+  margin-bottom: 20px;
+}
+.thumb-link {
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.thumb-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.22);
+}
+
+.thumb-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.corp-thumb.thumb-link:hover {
+  border-color: rgba(198, 164, 103, 0.75);
+}
