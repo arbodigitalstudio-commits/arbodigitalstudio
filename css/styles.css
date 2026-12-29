@@ -626,11 +626,11 @@ footer .footer-inner {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 
 footer .logo {
-  margin-bottom: 2px;
+  margin-bottom: 0;
   justify-content: center;
 }
 
@@ -641,29 +641,33 @@ footer .tl {
   color: #b8d6eb;
 }
 
-.footer-links {
+footer .footer-links {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 10px 20px;
-  margin: 6px 0;
-  font-size: 0.88rem;
+  align-items: center;
+  gap: 6px 18px;
+  max-width: 560px;
+  margin: 4px 0;
+  font-size: 0.86rem;
 }
 
-.footer-links a {
+footer .footer-links a {
   color: #c3d3e3;
   text-decoration: none;
+  padding: 2px 4px;
   transition: color 0.2s ease;
 }
 
-.footer-links a:hover {
+footer .footer-links a:hover,
+footer .footer-links a[aria-current] {
   color: #fff;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
 
 footer .social {
-  margin: 8px 0 4px;
+  margin: 6px 0 2px;
 }
 
 footer .social svg.ico {
