@@ -366,12 +366,12 @@ function applyLanguage(lang) {
     }
   });
 
-  document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
-    var key = el.getAttribute('data-i18n-html');
-    if (dict[key]) {
-      el.innerHTML = dict[key];
-    }
-  });
+document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
+  var key = el.getAttribute('data-i18n-html');
+  if (dict[key]) {
+    el.innerHTML = dict[key];
+  }
+});
 
   document.querySelectorAll('[data-i18n-content]').forEach(function (el) {
     var key = el.getAttribute('data-i18n-content');
