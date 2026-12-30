@@ -34,6 +34,8 @@ var TRANSLATIONS = {
     page_desc: 'Diseñamos, desarrollamos y optimizamos experiencias digitales que generan resultados.',
     nav_home: 'Inicio',
     nav_services: 'Servicios',
+    abt_t_kpi_t: 'Analítica y KPIs',
+    abt_t_kpi_d: 'Seguimiento de conversiones, eventos y rendimiento comercial.',
     nav_projects: 'Proyectos',
     nav_about: 'Nosotros',
     nav_contact: 'Contacto',
@@ -76,6 +78,11 @@ var TRANSLATIONS = {
     lines_eyebrow: '// líneas de solución',
     lines_heading: 'Cómo organizamos los servicios de ARBO',
     lines_lead: 'Mantenemos nuestras bases (Web, Commerce, Visual y Care) y las ordenamos en líneas claras para cotizar mejor.',
+    line_web_title: 'ARBO Web',
+    line_shop_title: 'ARBO Commerce',
+    line_ads_title: 'ARBO Marketing',
+    line_kpi_title: 'ARBO Analytics',
+    line_care_title: 'ARBO Care',
     badge_primary: 'Servicio principal',
     badge_upcoming: 'Próximamente',
     badge_phase: 'Fase 2',
@@ -142,6 +149,43 @@ var TRANSLATIONS = {
     abt_3_d: 'Publicamos con rendimiento y cuidado móvil.',
     abt_4_t: '04. Evolución',
     abt_4_d: 'Acompañamos mejoras continuas tras el lanzamiento.',
+    abt_who_title: 'Tecnología, creatividad y soluciones para crecer.',
+    abt_who_eyebrow: '// quiénes somos',
+    abt_who_heading: 'Quiénes somos',
+    abt_who_p1: 'ARBO Digital Studio es un estudio de soluciones digitales enfocado en ayudar a empresas y negocios a fortalecer su presencia online mediante el diseño, desarrollo e implementación de herramientas digitales.',
+    abt_who_p2: 'Creemos que la tecnología debe facilitar el crecimiento de los negocios, mejorar la experiencia de sus clientes y abrir nuevas oportunidades con un enfoque adaptado a cada objetivo.',
+    abt_mv_eyebrow: '// rumbo',
+    abt_mv_heading: 'Misión y visión',
+    abt_mission_t: 'Nuestra misión',
+    abt_mission_d: 'Ofrecer soluciones digitales funcionales y accesibles que permitan a empresas y negocios mejorar su presencia online, optimizar sus plataformas y aprovechar las oportunidades de la tecnología.',
+    abt_vision_t: 'Nuestra visión',
+    abt_vision_d: 'Convertirnos en un estudio digital reconocido por desarrollar soluciones tecnológicas de calidad, construir relaciones de confianza y acompañar el crecimiento digital de nuestros clientes.',
+    abt_val_eyebrow: '// valores',
+    abt_val_heading: 'Nuestros valores',
+    abt_v1_t: 'Calidad', abt_v1_d: 'Cuidar cada detalle de los proyectos.',
+    abt_v2_t: 'Compromiso', abt_v2_d: 'Cumplir los acuerdos y objetivos establecidos.',
+    abt_v3_t: 'Innovación', abt_v3_d: 'Buscar soluciones tecnológicas adecuadas.',
+    abt_v4_t: 'Transparencia', abt_v4_d: 'Comunicación clara sobre costos y alcances.',
+    abt_v5_t: 'Colaboración', abt_v5_d: 'Trabajar junto al cliente durante el proceso.',
+    abt_proc_heading: 'Cómo trabajamos',
+    abt_p1_t: 'Conocemos tu negocio', abt_p1_d: 'Escuchamos tus necesidades, objetivos, expectativas y dónde se pierden clientes.',
+    abt_p2_t: 'Planificamos la solución', abt_p2_d: 'Definimos arquitectura, alcance, funcionalidades, tiempos y la inversión.',
+    abt_p3_t: 'Diseñamos y desarrollamos', abt_p3_d: 'Construimos la solución digital acordada con cuidado visual y móvil.',
+    abt_p4_t: 'Revisamos y entregamos', abt_p4_d: 'Realizamos pruebas, ajustes y presentamos el proyecto terminado.',
+    abt_p5_t: 'Te acompañamos', abt_p5_d: 'Ofrecemos mantenimiento, soporte y evolución continua tras el lanzamiento.',
+    abt_tech_eyebrow: '// stack',
+    abt_tech_heading: 'Tecnologías que utilizamos',
+    abt_tech_lead: 'Herramientas elegidas según el alcance, el rendimiento y el mantenimiento de cada proyecto.',
+    abt_t_html_t: 'Estructura web', abt_t_html_d: 'Marcado semántico, accesible y listo para SEO.',
+    abt_t_css_t: 'Diseño adaptable', abt_t_css_d: 'Sistemas visuales responsivos para móvil y escritorio.',
+    abt_t_js_t: 'Interactividad', abt_t_js_d: 'Flujos ágiles, formularios y experiencia dinámica.',
+    abt_t_ts_t: 'Tipado y calidad', abt_t_ts_d: 'Código más seguro y mantenible en aplicaciones web.',
+    abt_t_react_t: 'Interfaces modulares', abt_t_react_d: 'Componentes escalables con React y Vite.',
+    abt_t_wp_t: 'Gestión de contenidos', abt_t_wp_d: 'Sitios y catálogos administrables por tu equipo.',
+    abt_t_py_t: 'Automatización y datos', abt_t_py_d: 'Scripts, integraciones y soporte técnico a medida.',
+    abt_t_db_t: 'Backend y datos', abt_t_db_d: 'PostgreSQL, Supabase y SQL para integridad de datos.',
+    abt_t_cloud_t: 'Cloud y CI/CD', abt_t_cloud_d: 'GitHub Actions, Cloudflare Pages y AWS (S3, CloudFront, Route 53).',
+    abt_t_qa_t: 'QA y automatización', abt_t_qa_d: 'Auditorías end-to-end y pruebas con Playwright.',
 
     cnt_page_title: 'Contacto | ARBO Digital Studio',
     cnt_page_desc: 'Cuéntanos qué necesitas para tu sitio web o solución digital en Guatemala. Escríbenos por formulario, WhatsApp, correo, LinkedIn o Instagram.',
@@ -235,6 +279,11 @@ var TRANSLATIONS = {
     lines_eyebrow: '// solution lines',
     lines_heading: 'How we organize ARBO services',
     lines_lead: 'We keep our core pillars (Web, Commerce, Visual, and Care) organized into clear lines for better quotes.',
+    line_web_title: 'ARBO Web',
+    line_shop_title: 'ARBO Commerce',
+    line_ads_title: 'ARBO Marketing',
+    line_kpi_title: 'ARBO Analytics',
+    line_care_title: 'ARBO Care',
     badge_primary: 'Core service',
     badge_upcoming: 'Coming soon',
     badge_phase: 'Phase 2',
@@ -301,6 +350,43 @@ var TRANSLATIONS = {
     abt_3_d: 'We launch with performance and mobile care.',
     abt_4_t: '04. Evolution',
     abt_4_d: 'We support continuous improvements after launch.',
+    abt_who_title: 'Technology, creativity, and solutions built to grow.',
+    abt_who_eyebrow: '// who we are',
+    abt_who_heading: 'Who we are',
+    abt_who_p1: 'ARBO Digital Studio is a digital solutions studio focused on helping businesses strengthen their online presence through the design, development, and implementation of digital tools.',
+    abt_who_p2: 'We believe technology should simplify business growth, improve customer experience, and unlock new opportunities tailored to each goal.',
+    abt_mv_eyebrow: '// direction',
+    abt_mv_heading: 'Mission & vision',
+    abt_mission_t: 'Our mission',
+    abt_mission_d: 'Deliver functional, accessible digital solutions that help businesses improve their online presence, optimize their platforms, and capture new opportunities.',
+    abt_vision_t: 'Our vision',
+    abt_vision_d: 'Become a recognized digital studio known for quality engineering, lasting trust, and ongoing support as our clients grow.',
+    abt_val_eyebrow: '// values',
+    abt_val_heading: 'Our values',
+    abt_v1_t: 'Quality', abt_v1_d: 'Caring for every detail of the project.',
+    abt_v2_t: 'Commitment', abt_v2_d: 'Delivering on agreed scope and goals.',
+    abt_v3_t: 'Innovation', abt_v3_d: 'Choosing the right technology for each case.',
+    abt_v4_t: 'Transparency', abt_v4_d: 'Clear communication around costs and scope.',
+    abt_v5_t: 'Collaboration', abt_v5_d: 'Working side by side with the client throughout.',
+    abt_proc_heading: 'How we work',
+    abt_p1_t: 'Understand your business', abt_p1_d: 'We listen to your goals, expectations, and where leads drop off.',
+    abt_p2_t: 'Plan the solution', abt_p2_d: 'We define architecture, scope, features, timelines, and investment.',
+    abt_p3_t: 'Design & build', abt_p3_d: 'We craft the agreed solution with mobile and visual care.',
+    abt_p4_t: 'Review & deliver', abt_p4_d: 'We run QA, refinements, and present the finished work.',
+    abt_p5_t: 'Ongoing partnership', abt_p5_d: 'We provide maintenance, support, and continuous evolution after launch.',
+    abt_tech_eyebrow: '// stack',
+    abt_tech_heading: 'Technologies we use',
+    abt_tech_lead: 'Tools chosen around scope, performance, and long-term maintainability.',
+    abt_t_html_t: 'Web structure', abt_t_html_d: 'Semantic, accessible markup ready for SEO.',
+    abt_t_css_t: 'Responsive design', abt_t_css_d: 'Visual systems that adapt across mobile and desktop.',
+    abt_t_js_t: 'Interactivity', abt_t_js_d: 'Fast flows, forms, and dynamic UX.',
+    abt_t_ts_t: 'Typing & reliability', abt_t_ts_d: 'Safer, more maintainable code for web apps.',
+    abt_t_react_t: 'Modular interfaces', abt_t_react_d: 'Scalable components with React and Vite.',
+    abt_t_wp_t: 'Content management', abt_t_wp_d: 'Sites and catalogs your team can manage.',
+    abt_t_py_t: 'Automation & data', abt_t_py_d: 'Scripts, integrations, and tailored technical support.',
+    abt_t_db_t: 'Backend & data', abt_t_db_d: 'PostgreSQL, Supabase, and SQL for data integrity.',
+    abt_t_cloud_t: 'Cloud & CI/CD', abt_t_cloud_d: 'GitHub Actions, Cloudflare Pages, and AWS (S3, CloudFront, Route 53).',
+    abt_t_qa_t: 'QA & automation', abt_t_qa_d: 'End-to-end audits and testing with Playwright.',
 
     cnt_page_title: 'Contact | ARBO Digital Studio',
     cnt_page_desc: 'Tell us what you need for your website or digital solution in Guatemala. Reach out via form, WhatsApp, email, LinkedIn, or Instagram.',
@@ -344,7 +430,9 @@ var TRANSLATIONS = {
     confirm_reset: 'Send another inquiry',
     err_send: 'Could not send your message. Please try again in a few minutes.',
     err_net: 'There was a connection problem while sending. Try again or message us on WhatsApp.',
-    wa_text: 'Hello ARBO Digital Studio, I would like to ask about a project.'
+    wa_text: 'Hello ARBO Digital Studio, I would like to ask about a project.',
+    abt_t_kpi_t: 'Analytics & KPIs', 
+    abt_t_kpi_d: 'Conversion tracking, event telemetry, and commercial performance.'
   }
 };
 
@@ -366,12 +454,12 @@ function applyLanguage(lang) {
     }
   });
 
-document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
-  var key = el.getAttribute('data-i18n-html');
-  if (dict[key]) {
-    el.innerHTML = dict[key];
-  }
-});
+  document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
+    var key = el.getAttribute('data-i18n-html');
+    if (dict[key]) {
+      el.innerHTML = dict[key];
+    }
+  });
 
   document.querySelectorAll('[data-i18n-content]').forEach(function (el) {
     var key = el.getAttribute('data-i18n-content');
